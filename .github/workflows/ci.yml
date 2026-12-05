@@ -30,7 +30,7 @@ jobs:
       - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5
       - uses: microsoft/apm-action@d723bb64ed70c135bbaf87d126b721dd2dae0439 # v1
         with:
-          apm-version: "0.29.0"
+          apm-version: "0.39.4"
           setup-only: true
       - name: Audit tracked source files
         shell: bash
@@ -56,7 +56,7 @@ jobs:
       - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5
       - uses: microsoft/apm-action@d723bb64ed70c135bbaf87d126b721dd2dae0439 # v1
         with:
-          apm-version: "0.29.0"
+          apm-version: "0.39.4"
           setup-only: true
       - name: Install checked-out package into a disposable consumer
         env:
